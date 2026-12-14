@@ -1,0 +1,30 @@
+# Machine: Apple M1, 8 cores, go version go1.21.0 darwin/arm64
+# Input: ad_data.csv, 1043304870 bytes
+## ./bin/aggregator --input ad_data.csv --output results --workers 8
+Processed 26843544 rows (0 malformed, skipped) across 50 campaigns in 1.908s
+Workers: 8, Go runtime memory obtained from OS: 20.2 MiB
+Wrote top10_ctr.csv and top10_cpa.csv to results
+        1.95 real         7.57 user         0.64 sys
+            14925824  maximum resident set size
+            13632384  peak memory footprint
+## ./bin/aggregator --input ad_data.csv --output results --workers 8
+Processed 26843544 rows (0 malformed, skipped) across 50 campaigns in 1.386s
+Workers: 8, Go runtime memory obtained from OS: 20.2 MiB
+Wrote top10_ctr.csv and top10_cpa.csv to results
+        1.38 real         7.96 user         0.23 sys
+            14925824  maximum resident set size
+            13534144  peak memory footprint
+## ./bin/aggregator --input ad_data.csv --output results --workers 8
+Processed 26843544 rows (0 malformed, skipped) across 50 campaigns in 1.214s
+Workers: 8, Go runtime memory obtained from OS: 20.5 MiB
+Wrote top10_ctr.csv and top10_cpa.csv to results
+        1.21 real         7.83 user         0.19 sys
+            14974976  maximum resident set size
+            13566848  peak memory footprint
+## ./bin/aggregator --input ad_data.csv --output results --workers 1
+Processed 26843544 rows (0 malformed, skipped) across 50 campaigns in 5.672s
+Workers: 1, Go runtime memory obtained from OS: 7.4 MiB
+Wrote top10_ctr.csv and top10_cpa.csv to results
+        5.67 real         5.54 user         0.10 sys
+             5619712  maximum resident set size
+             4244416  peak memory footprint
